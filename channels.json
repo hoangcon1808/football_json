@@ -424,56 +424,6 @@
           ]
         },
         {
-          "id": "CO LA TV-123000",
-          "name": "⚽ 12:30 | CLB Magdeburg vs Energie Cottbus",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "image": {
-            "padding": 1,
-            "background_color": "#ececec",
-            "display": "contain",
-            "url": "https://img.cltvap.cc/football/team/e4dba0e2b72f3f545ece098b91b811a1.png!w80",
-            "width": 1600,
-            "height": 1200
-          },
-          "labels": [
-            {
-              "text": "● Live",
-              "position": "top-left",
-              "color": "#00ffffff",
-              "text_color": "#ff0000"
-            }
-          ],
-          "sources": [
-            {
-              "id": "CO LA TV-123000",
-              "name": "CO LA TV",
-              "contents": [
-                {
-                  "id": "CO LA TV-123000",
-                  "name": "12:30 | CLB Magdeburg vs Energie Cottbus",
-                  "streams": [
-                    {
-                      "id": "CO LA TV-123000",
-                      "name": "Chính",
-                      "stream_links": [
-                        {
-                          "id": "lnk-1",
-                          "name": "Link 1",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://live05.wecile.app/live/33860426.m3u8"
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
           "id": "CO LA TV-130000",
           "name": "⚽ 13:00 | Qatar vs Nhật Bản",
           "type": "single",
@@ -574,8 +524,8 @@
           ]
         },
         {
-          "id": "CO LA TV-133000",
-          "name": "⚽ 13:30 | Feyenoord vs Câu lạc bộ AFC Ajax",
+          "id": "CO LA TV-134000",
+          "name": "⚽ 13:40 | Feyenoord vs Câu lạc bộ AFC Ajax",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -597,15 +547,15 @@
           ],
           "sources": [
             {
-              "id": "CO LA TV-133000",
+              "id": "CO LA TV-134000",
               "name": "CO LA TV",
               "contents": [
                 {
-                  "id": "CO LA TV-133000",
-                  "name": "13:30 | Feyenoord vs Câu lạc bộ AFC Ajax",
+                  "id": "CO LA TV-134000",
+                  "name": "13:40 | Feyenoord vs Câu lạc bộ AFC Ajax",
                   "streams": [
                     {
-                      "id": "CO LA TV-133000",
+                      "id": "CO LA TV-134000",
                       "name": "Chính",
                       "stream_links": [
                         {
@@ -5014,6 +4964,56 @@
                           "type": "hls",
                           "default": true,
                           "url": "https://live05.wecile.app/live/99121525.m3u8"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "CO LA TV-110000",
+          "name": "⚽ 11:00 | Học viện Viseu U23 vs Santa Clara U23",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "image": {
+            "padding": 1,
+            "background_color": "#ececec",
+            "display": "contain",
+            "url": "https://img.cltvap.cc/football/team/d48bf087cac6d7c3f62fb7c8d55f89b5.png!w80",
+            "width": 1600,
+            "height": 1200
+          },
+          "labels": [
+            {
+              "text": "● Live",
+              "position": "top-left",
+              "color": "#00ffffff",
+              "text_color": "#ff0000"
+            }
+          ],
+          "sources": [
+            {
+              "id": "CO LA TV-110000",
+              "name": "CO LA TV",
+              "contents": [
+                {
+                  "id": "CO LA TV-110000",
+                  "name": "11:00 | Học viện Viseu U23 vs Santa Clara U23",
+                  "streams": [
+                    {
+                      "id": "CO LA TV-110000",
+                      "name": "Chính",
+                      "stream_links": [
+                        {
+                          "id": "lnk-1",
+                          "name": "Link 1",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://live05.wecile.app/live/49572724.m3u8"
                         }
                       ]
                     }
