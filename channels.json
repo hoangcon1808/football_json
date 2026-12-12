@@ -24,6 +24,56 @@
       "enable_detail": false,
       "channels": [
         {
+          "id": "CO LA TV-130000",
+          "name": "⚽ 13:00 | CLB Levante vs Alaves",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "image": {
+            "padding": 1,
+            "background_color": "#ececec",
+            "display": "contain",
+            "url": "https://img.cltvap.cc/football/team/13e2038bd23a38ce32a3eb259c8bf7d8.png!w80",
+            "width": 1600,
+            "height": 1200
+          },
+          "labels": [
+            {
+              "text": "● Live",
+              "position": "top-left",
+              "color": "#00ffffff",
+              "text_color": "#ff0000"
+            }
+          ],
+          "sources": [
+            {
+              "id": "CO LA TV-130000",
+              "name": "CO LA TV",
+              "contents": [
+                {
+                  "id": "CO LA TV-130000",
+                  "name": "13:00 | CLB Levante vs Alaves",
+                  "streams": [
+                    {
+                      "id": "CO LA TV-130000",
+                      "name": "Chính",
+                      "stream_links": [
+                        {
+                          "id": "lnk-1",
+                          "name": "Link 1",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://live05.wecile.app/live/33982309.m3u8"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
           "id": "CO LA TV-110000",
           "name": "⚽ 11:00 | CLB XM Hai Phong vs Bac Ninh",
           "type": "single",
@@ -174,8 +224,8 @@
           ]
         },
         {
-          "id": "CO LA TV-120000",
-          "name": "⚽ 12:00 | Hertha BSC vs Darmstadt",
+          "id": "CO LA TV-113500",
+          "name": "⚽ 11:35 | Beijing Shougang vs Tianjin Pioneers",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -183,7 +233,7 @@
             "padding": 1,
             "background_color": "#ececec",
             "display": "contain",
-            "url": "https://img.cltvap.cc/football/team/1f74843bf2ffff474d23d387fa240102.png!w80",
+            "url": "https://img.cltvap.cc/basketball/team/46cf02209721e88c21a85f35faeaa5f1.png!w80",
             "width": 1600,
             "height": 1200
           },
@@ -197,15 +247,15 @@
           ],
           "sources": [
             {
-              "id": "CO LA TV-120000",
+              "id": "CO LA TV-113500",
               "name": "CO LA TV",
               "contents": [
                 {
-                  "id": "CO LA TV-120000",
-                  "name": "12:00 | Hertha BSC vs Darmstadt",
+                  "id": "CO LA TV-113500",
+                  "name": "11:35 | Beijing Shougang vs Tianjin Pioneers",
                   "streams": [
                     {
-                      "id": "CO LA TV-120000",
+                      "id": "CO LA TV-113500",
                       "name": "Chính",
                       "stream_links": [
                         {
@@ -213,7 +263,7 @@
                           "name": "Link 1",
                           "type": "hls",
                           "default": true,
-                          "url": "https://live05.wecile.app/live/75915087.m3u8"
+                          "url": "https://live05.wecile.app/live/56998120.m3u8"
                         }
                       ]
                     }
@@ -274,8 +324,8 @@
           ]
         },
         {
-          "id": "CO LA TV-113500",
-          "name": "⚽ 11:35 | Beijing Shougang vs Tianjin Pioneers",
+          "id": "CO LA TV-120000",
+          "name": "⚽ 12:00 | Hertha BSC vs Darmstadt",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -283,7 +333,7 @@
             "padding": 1,
             "background_color": "#ececec",
             "display": "contain",
-            "url": "https://img.cltvap.cc/basketball/team/46cf02209721e88c21a85f35faeaa5f1.png!w80",
+            "url": "https://img.cltvap.cc/football/team/1f74843bf2ffff474d23d387fa240102.png!w80",
             "width": 1600,
             "height": 1200
           },
@@ -297,15 +347,15 @@
           ],
           "sources": [
             {
-              "id": "CO LA TV-113500",
+              "id": "CO LA TV-120000",
               "name": "CO LA TV",
               "contents": [
                 {
-                  "id": "CO LA TV-113500",
-                  "name": "11:35 | Beijing Shougang vs Tianjin Pioneers",
+                  "id": "CO LA TV-120000",
+                  "name": "12:00 | Hertha BSC vs Darmstadt",
                   "streams": [
                     {
-                      "id": "CO LA TV-113500",
+                      "id": "CO LA TV-120000",
                       "name": "Chính",
                       "stream_links": [
                         {
@@ -313,7 +363,7 @@
                           "name": "Link 1",
                           "type": "hls",
                           "default": true,
-                          "url": "https://live05.wecile.app/live/56998120.m3u8"
+                          "url": "https://live05.wecile.app/live/75915087.m3u8"
                         }
                       ]
                     }
@@ -514,56 +564,6 @@
                           "type": "hls",
                           "default": true,
                           "url": "https://live05.wecile.app/live/07428422.m3u8"
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "CO LA TV-130000",
-          "name": "⚽ 13:00 | CLB Levante vs Alaves",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "image": {
-            "padding": 1,
-            "background_color": "#ececec",
-            "display": "contain",
-            "url": "https://img.cltvap.cc/football/team/13e2038bd23a38ce32a3eb259c8bf7d8.png!w80",
-            "width": 1600,
-            "height": 1200
-          },
-          "labels": [
-            {
-              "text": "● Live",
-              "position": "top-left",
-              "color": "#00ffffff",
-              "text_color": "#ff0000"
-            }
-          ],
-          "sources": [
-            {
-              "id": "CO LA TV-130000",
-              "name": "CO LA TV",
-              "contents": [
-                {
-                  "id": "CO LA TV-130000",
-                  "name": "13:00 | CLB Levante vs Alaves",
-                  "streams": [
-                    {
-                      "id": "CO LA TV-130000",
-                      "name": "Chính",
-                      "stream_links": [
-                        {
-                          "id": "lnk-1",
-                          "name": "Link 1",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://live05.wecile.app/live/33982309.m3u8"
                         }
                       ]
                     }
