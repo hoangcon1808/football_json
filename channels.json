@@ -24,6 +24,56 @@
       "enable_detail": false,
       "channels": [
         {
+          "id": "CO LA TV-113000",
+          "name": "⚽ 11:30 | S.S. Lazio vs A.S. Roma",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "image": {
+            "padding": 1,
+            "background_color": "#ececec",
+            "display": "contain",
+            "url": "https://img.cltvap.cc/football/team/5a2ff46efa33abc6b2908eb6279dfbf8.png!w80",
+            "width": 1600,
+            "height": 1200
+          },
+          "labels": [
+            {
+              "text": "● Live",
+              "position": "top-left",
+              "color": "#00ffffff",
+              "text_color": "#ff0000"
+            }
+          ],
+          "sources": [
+            {
+              "id": "CO LA TV-113000",
+              "name": "CO LA TV",
+              "contents": [
+                {
+                  "id": "CO LA TV-113000",
+                  "name": "11:30 | S.S. Lazio vs A.S. Roma",
+                  "streams": [
+                    {
+                      "id": "CO LA TV-113000",
+                      "name": "Chính",
+                      "stream_links": [
+                        {
+                          "id": "lnk-1",
+                          "name": "Link 1",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://live05.wecile.app/live/08552895.m3u8"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
           "id": "CO LA TV-100000",
           "name": "⚽ 10:00 | Đông Á Thanh Hóa vs Thành phố Hồ Chí Minh",
           "type": "single",
@@ -64,56 +114,6 @@
                           "type": "hls",
                           "default": true,
                           "url": "https://live05.wecile.app/live/75915087.m3u8"
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "CO LA TV-103000",
-          "name": "⚽ 10:30 | CLB Kocaelispor vs Genclerbirligi",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "image": {
-            "padding": 1,
-            "background_color": "#ececec",
-            "display": "contain",
-            "url": "https://img.cltvap.cc/football/team/8dfbbd630a401d819054748332f33849.png!w80",
-            "width": 1600,
-            "height": 1200
-          },
-          "labels": [
-            {
-              "text": "● Live",
-              "position": "top-left",
-              "color": "#00ffffff",
-              "text_color": "#ff0000"
-            }
-          ],
-          "sources": [
-            {
-              "id": "CO LA TV-103000",
-              "name": "CO LA TV",
-              "contents": [
-                {
-                  "id": "CO LA TV-103000",
-                  "name": "10:30 | CLB Kocaelispor vs Genclerbirligi",
-                  "streams": [
-                    {
-                      "id": "CO LA TV-103000",
-                      "name": "Chính",
-                      "stream_links": [
-                        {
-                          "id": "lnk-1",
-                          "name": "Link 1",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://live05.wecile.app/live/87379114.m3u8"
                         }
                       ]
                     }
@@ -174,8 +174,8 @@
           ]
         },
         {
-          "id": "CO LA TV-113000",
-          "name": "⚽ 11:30 | S.S. Lazio vs A.S. Roma",
+          "id": "CO LA TV-103000",
+          "name": "⚽ 10:30 | CLB Kocaelispor vs Genclerbirligi",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -183,7 +183,7 @@
             "padding": 1,
             "background_color": "#ececec",
             "display": "contain",
-            "url": "https://img.cltvap.cc/football/team/5a2ff46efa33abc6b2908eb6279dfbf8.png!w80",
+            "url": "https://img.cltvap.cc/football/team/8dfbbd630a401d819054748332f33849.png!w80",
             "width": 1600,
             "height": 1200
           },
@@ -197,15 +197,15 @@
           ],
           "sources": [
             {
-              "id": "CO LA TV-113000",
+              "id": "CO LA TV-103000",
               "name": "CO LA TV",
               "contents": [
                 {
-                  "id": "CO LA TV-113000",
-                  "name": "11:30 | S.S. Lazio vs A.S. Roma",
+                  "id": "CO LA TV-103000",
+                  "name": "10:30 | CLB Kocaelispor vs Genclerbirligi",
                   "streams": [
                     {
-                      "id": "CO LA TV-113000",
+                      "id": "CO LA TV-103000",
                       "name": "Chính",
                       "stream_links": [
                         {
@@ -213,7 +213,7 @@
                           "name": "Link 1",
                           "type": "hls",
                           "default": true,
-                          "url": "https://live05.wecile.app/live/08552895.m3u8"
+                          "url": "https://live05.wecile.app/live/87379114.m3u8"
                         }
                       ]
                     }
