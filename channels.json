@@ -125,56 +125,6 @@
         },
         {
           "id": "CO LA TV-200000",
-          "name": "⚽ 20:00 | AS Monaco vs Lincoln Red Imps",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "image": {
-            "padding": 1,
-            "background_color": "#ececec",
-            "display": "contain",
-            "url": "https://img.cltvap.cc/football/team/693af0d277fe3179594695614dce8666.png!w80",
-            "width": 1600,
-            "height": 1200
-          },
-          "labels": [
-            {
-              "text": "● Live",
-              "position": "top-left",
-              "color": "#00ffffff",
-              "text_color": "#ff0000"
-            }
-          ],
-          "sources": [
-            {
-              "id": "CO LA TV-200000",
-              "name": "CO LA TV",
-              "contents": [
-                {
-                  "id": "CO LA TV-200000",
-                  "name": "20:00 | AS Monaco vs Lincoln Red Imps",
-                  "streams": [
-                    {
-                      "id": "CO LA TV-200000",
-                      "name": "Chính",
-                      "stream_links": [
-                        {
-                          "id": "lnk-1",
-                          "name": "Link 1",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://live05.wecile.app/live/07428422.m3u8"
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "CO LA TV-200000",
           "name": "⚽ 20:00 | AFC Ajax vs Getafe CF",
           "type": "single",
           "display": "thumbnail-only",
@@ -264,6 +214,56 @@
                           "type": "hls",
                           "default": true,
                           "url": "https://live05.wecile.app/live/78905744.m3u8"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "CO LA TV-200000",
+          "name": "⚽ 20:00 | AS Monaco vs Lincoln Red Imps",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "image": {
+            "padding": 1,
+            "background_color": "#ececec",
+            "display": "contain",
+            "url": "https://img.cltvap.cc/football/team/693af0d277fe3179594695614dce8666.png!w80",
+            "width": 1600,
+            "height": 1200
+          },
+          "labels": [
+            {
+              "text": "● Live",
+              "position": "top-left",
+              "color": "#00ffffff",
+              "text_color": "#ff0000"
+            }
+          ],
+          "sources": [
+            {
+              "id": "CO LA TV-200000",
+              "name": "CO LA TV",
+              "contents": [
+                {
+                  "id": "CO LA TV-200000",
+                  "name": "20:00 | AS Monaco vs Lincoln Red Imps",
+                  "streams": [
+                    {
+                      "id": "CO LA TV-200000",
+                      "name": "Chính",
+                      "stream_links": [
+                        {
+                          "id": "lnk-1",
+                          "name": "Link 1",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://live05.wecile.app/live/07428422.m3u8"
                         }
                       ]
                     }
@@ -3163,7 +3163,7 @@
                           "name": "Link 1",
                           "type": "hls",
                           "default": true,
-                          "url": "https://live05.wecile.app/live/59444581.m3u8"
+                          "url": "https://live05.wecile.app/live/33860426.m3u8"
                         }
                       ]
                     }
@@ -3663,7 +3663,7 @@
                           "name": "Link 1",
                           "type": "hls",
                           "default": true,
-                          "url": "https://live05.wecile.app/live/59444581.m3u8"
+                          "url": "https://live05.wecile.app/live/33860426.m3u8"
                         }
                       ]
                     }
@@ -4125,7 +4125,7 @@
         },
         {
           "id": "CO LA TV-110000",
-          "name": "⚽ 11:00 | Than Quảng Ninh vs Huế",
+          "name": "⚽ 11:00 | Thép Cần Thơ vs Huế",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -4152,7 +4152,7 @@
               "contents": [
                 {
                   "id": "CO LA TV-110000",
-                  "name": "11:00 | Than Quảng Ninh vs Huế",
+                  "name": "11:00 | Thép Cần Thơ vs Huế",
                   "streams": [
                     {
                       "id": "CO LA TV-110000",
@@ -4175,7 +4175,7 @@
         },
         {
           "id": "CO LA TV-110000",
-          "name": "⚽ 11:00 | Hung Yen vs Bà Rịa Vũng Tàu",
+          "name": "⚽ 11:00 | Hung Yen vs TP Hồ Chí Minh",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -4202,7 +4202,7 @@
               "contents": [
                 {
                   "id": "CO LA TV-110000",
-                  "name": "11:00 | Hung Yen vs Bà Rịa Vũng Tàu",
+                  "name": "11:00 | Hung Yen vs TP Hồ Chí Minh",
                   "streams": [
                     {
                       "id": "CO LA TV-110000",
@@ -4214,56 +4214,6 @@
                           "type": "hls",
                           "default": true,
                           "url": "https://live05.wecile.app/live/18812304.m3u8"
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "CO LA TV-113000",
-          "name": "⚽ 11:30 | Sepsi vs FK Csikszereda Miercurea Ciuc",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "image": {
-            "padding": 1,
-            "background_color": "#ececec",
-            "display": "contain",
-            "url": "https://img.cltvap.cc/football/team/dda72c92fb0464e77807b12a5db4994d.png!w80",
-            "width": 1600,
-            "height": 1200
-          },
-          "labels": [
-            {
-              "text": "● Live",
-              "position": "top-left",
-              "color": "#00ffffff",
-              "text_color": "#ff0000"
-            }
-          ],
-          "sources": [
-            {
-              "id": "CO LA TV-113000",
-              "name": "CO LA TV",
-              "contents": [
-                {
-                  "id": "CO LA TV-113000",
-                  "name": "11:30 | Sepsi vs FK Csikszereda Miercurea Ciuc",
-                  "streams": [
-                    {
-                      "id": "CO LA TV-113000",
-                      "name": "Chính",
-                      "stream_links": [
-                        {
-                          "id": "lnk-1",
-                          "name": "Link 1",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://live05.wecile.app/live/08552895.m3u8"
                         }
                       ]
                     }
@@ -4475,7 +4425,7 @@
         },
         {
           "id": "CO LA TV-123000",
-          "name": "⚽ 12:30 | Câu lạc bộ bóng đá Brentford vs Câu lạc bộ bóng đá Newcastle United",
+          "name": "⚽ 12:30 | Brentford vs Newcastle United",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -4502,7 +4452,7 @@
               "contents": [
                 {
                   "id": "CO LA TV-123000",
-                  "name": "12:30 | Câu lạc bộ bóng đá Brentford vs Câu lạc bộ bóng đá Newcastle United",
+                  "name": "12:30 | Brentford vs Newcastle United",
                   "streams": [
                     {
                       "id": "CO LA TV-123000",
@@ -4663,7 +4613,7 @@
                           "name": "Link 1",
                           "type": "hls",
                           "default": true,
-                          "url": "https://live05.wecile.app/live/59444581.m3u8"
+                          "url": "https://live05.wecile.app/live/07808742.m3u8"
                         }
                       ]
                     }
@@ -4925,7 +4875,7 @@
         },
         {
           "id": "CO LA TV-150000",
-          "name": "⚽ 15:00 | Câu lạc bộ bóng đá Bournemouth vs CLB Coventry City",
+          "name": "⚽ 15:00 | Bournemouth vs Coventry",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -4952,7 +4902,7 @@
               "contents": [
                 {
                   "id": "CO LA TV-150000",
-                  "name": "15:00 | Câu lạc bộ bóng đá Bournemouth vs CLB Coventry City",
+                  "name": "15:00 | Bournemouth vs Coventry",
                   "streams": [
                     {
                       "id": "CO LA TV-150000",
@@ -4975,7 +4925,7 @@
         },
         {
           "id": "CO LA TV-150000",
-          "name": "⚽ 15:00 | Câu lạc bộ bóng đá thành phố Manchester  vs CLB Hull City",
+          "name": "⚽ 15:00 | Manchester City vs Hull City",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -5002,7 +4952,7 @@
               "contents": [
                 {
                   "id": "CO LA TV-150000",
-                  "name": "15:00 | Câu lạc bộ bóng đá thành phố Manchester  vs CLB Hull City",
+                  "name": "15:00 | Manchester City vs Hull City",
                   "streams": [
                     {
                       "id": "CO LA TV-150000",
@@ -5014,6 +4964,56 @@
                           "type": "hls",
                           "default": true,
                           "url": "https://live05.wecile.app/live/33982309.m3u8"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "CO LA TV-150000",
+          "name": "⚽ 15:00 | Leeds United vs Fulham",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "image": {
+            "padding": 1,
+            "background_color": "#ececec",
+            "display": "contain",
+            "url": "https://img.cltvap.cc/football/team/1d7680c902207ad6cc3a40bc5125bdf5.png!w80",
+            "width": 1600,
+            "height": 1200
+          },
+          "labels": [
+            {
+              "text": "● Live",
+              "position": "top-left",
+              "color": "#00ffffff",
+              "text_color": "#ff0000"
+            }
+          ],
+          "sources": [
+            {
+              "id": "CO LA TV-150000",
+              "name": "CO LA TV",
+              "contents": [
+                {
+                  "id": "CO LA TV-150000",
+                  "name": "15:00 | Leeds United vs Fulham",
+                  "streams": [
+                    {
+                      "id": "CO LA TV-150000",
+                      "name": "Chính",
+                      "stream_links": [
+                        {
+                          "id": "lnk-1",
+                          "name": "Link 1",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://live05.wecile.app/live/14830711.m3u8"
                         }
                       ]
                     }
