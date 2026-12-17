@@ -25,7 +25,7 @@
       "channels": [
         {
           "id": "CO LA TV-000000",
-          "name": "⚽ 00:00 | Đội bóng rổ Boston Celtics vs Washington Wizards",
+          "name": "⚽ 00:00 | Boston Celtics vs Washington Wizards",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -52,7 +52,7 @@
               "contents": [
                 {
                   "id": "CO LA TV-000000",
-                  "name": "00:00 | Đội bóng rổ Boston Celtics vs Washington Wizards",
+                  "name": "00:00 | Boston Celtics vs Washington Wizards",
                   "streams": [
                     {
                       "id": "CO LA TV-000000",
@@ -1464,6 +1464,56 @@
                           "type": "hls",
                           "default": true,
                           "url": "https://live05.wecile.app/live/49572724.m3u8"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "CO LA TV-154500",
+          "name": "⚽ 15:45 | Al Arabi vs Al Salmiya",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "image": {
+            "padding": 1,
+            "background_color": "#ececec",
+            "display": "contain",
+            "url": "https://img.cltvap.cc/football/team/0d0ee7e6982f19a4a607590c2425f7c1.png!w80",
+            "width": 1600,
+            "height": 1200
+          },
+          "labels": [
+            {
+              "text": "● Live",
+              "position": "top-left",
+              "color": "#00ffffff",
+              "text_color": "#ff0000"
+            }
+          ],
+          "sources": [
+            {
+              "id": "CO LA TV-154500",
+              "name": "CO LA TV",
+              "contents": [
+                {
+                  "id": "CO LA TV-154500",
+                  "name": "15:45 | Al Arabi vs Al Salmiya",
+                  "streams": [
+                    {
+                      "id": "CO LA TV-154500",
+                      "name": "Chính",
+                      "stream_links": [
+                        {
+                          "id": "lnk-1",
+                          "name": "Link 1",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://live05.wecile.app/live/14707124.m3u8"
                         }
                       ]
                     }
