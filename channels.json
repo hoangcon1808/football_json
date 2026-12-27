@@ -174,56 +174,6 @@
           ]
         },
         {
-          "id": "CO LA TV-170000",
-          "name": "⚽ 17:00 | Egnatia vs Dinamo Tirana",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "image": {
-            "padding": 1,
-            "background_color": "#ececec",
-            "display": "contain",
-            "url": "https://img.cltvap.cc/football/team/caa1464dfa3740d8e7ba32959576cb66.png!w80",
-            "width": 1600,
-            "height": 1200
-          },
-          "labels": [
-            {
-              "text": "● Live",
-              "position": "top-left",
-              "color": "#00ffffff",
-              "text_color": "#ff0000"
-            }
-          ],
-          "sources": [
-            {
-              "id": "CO LA TV-170000",
-              "name": "CO LA TV",
-              "contents": [
-                {
-                  "id": "CO LA TV-170000",
-                  "name": "17:00 | Egnatia vs Dinamo Tirana",
-                  "streams": [
-                    {
-                      "id": "CO LA TV-170000",
-                      "name": "Chính",
-                      "stream_links": [
-                        {
-                          "id": "lnk-1",
-                          "name": "Link 1",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://live05.wecile.app/live/18812304.m3u8"
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
           "id": "CO LA TV-173000",
           "name": "⚽ 17:30 | KAA Gent vs Antwerp",
           "type": "single",
@@ -274,8 +224,8 @@
           ]
         },
         {
-          "id": "CO LA TV-180000",
-          "name": "⚽ 18:00 | Pyramids vs Zamalek",
+          "id": "CO LA TV-173000",
+          "name": "⚽ 17:30 | Egnatia vs Dinamo Tirana",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -283,7 +233,7 @@
             "padding": 1,
             "background_color": "#ececec",
             "display": "contain",
-            "url": "https://img.cltvap.cc/football/team/0c750c05518db78eeabc97fb11574fed.png!w80",
+            "url": "https://img.cltvap.cc/football/team/caa1464dfa3740d8e7ba32959576cb66.png!w80",
             "width": 1600,
             "height": 1200
           },
@@ -297,15 +247,15 @@
           ],
           "sources": [
             {
-              "id": "CO LA TV-180000",
+              "id": "CO LA TV-173000",
               "name": "CO LA TV",
               "contents": [
                 {
-                  "id": "CO LA TV-180000",
-                  "name": "18:00 | Pyramids vs Zamalek",
+                  "id": "CO LA TV-173000",
+                  "name": "17:30 | Egnatia vs Dinamo Tirana",
                   "streams": [
                     {
-                      "id": "CO LA TV-180000",
+                      "id": "CO LA TV-173000",
                       "name": "Chính",
                       "stream_links": [
                         {
@@ -313,7 +263,7 @@
                           "name": "Link 1",
                           "type": "hls",
                           "default": true,
-                          "url": "https://live05.wecile.app/live/16226575.m3u8"
+                          "url": "https://live05.wecile.app/live/18812304.m3u8"
                         }
                       ]
                     }
@@ -364,6 +314,56 @@
                           "type": "hls",
                           "default": true,
                           "url": "https://live05.wecile.app/live/99121525.m3u8"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "CO LA TV-180000",
+          "name": "⚽ 18:00 | Pyramids vs Zamalek",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "image": {
+            "padding": 1,
+            "background_color": "#ececec",
+            "display": "contain",
+            "url": "https://img.cltvap.cc/football/team/0c750c05518db78eeabc97fb11574fed.png!w80",
+            "width": 1600,
+            "height": 1200
+          },
+          "labels": [
+            {
+              "text": "● Live",
+              "position": "top-left",
+              "color": "#00ffffff",
+              "text_color": "#ff0000"
+            }
+          ],
+          "sources": [
+            {
+              "id": "CO LA TV-180000",
+              "name": "CO LA TV",
+              "contents": [
+                {
+                  "id": "CO LA TV-180000",
+                  "name": "18:00 | Pyramids vs Zamalek",
+                  "streams": [
+                    {
+                      "id": "CO LA TV-180000",
+                      "name": "Chính",
+                      "stream_links": [
+                        {
+                          "id": "lnk-1",
+                          "name": "Link 1",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://live05.wecile.app/live/16226575.m3u8"
                         }
                       ]
                     }
