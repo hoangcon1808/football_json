@@ -174,8 +174,8 @@
           ]
         },
         {
-          "id": "CO LA TV-180000",
-          "name": "⚽ 18:00 | FC tương lai vs El Masry",
+          "id": "CO LA TV-201500",
+          "name": "⚽ 20:15 | Southampton vs West Ham United",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -183,7 +183,7 @@
             "padding": 1,
             "background_color": "#ececec",
             "display": "contain",
-            "url": "https://img.cltvap.cc/football/team/53f4bc55c48cd39be78fa4fa69645f31.png!w80",
+            "url": "https://img.cltvap.cc/football/team/4623d3fa1cda20d1f289dce9dc803527.png!w80",
             "width": 1600,
             "height": 1200
           },
@@ -197,15 +197,15 @@
           ],
           "sources": [
             {
-              "id": "CO LA TV-180000",
+              "id": "CO LA TV-201500",
               "name": "CO LA TV",
               "contents": [
                 {
-                  "id": "CO LA TV-180000",
-                  "name": "18:00 | FC tương lai vs El Masry",
+                  "id": "CO LA TV-201500",
+                  "name": "20:15 | Southampton vs West Ham United",
                   "streams": [
                     {
-                      "id": "CO LA TV-180000",
+                      "id": "CO LA TV-201500",
                       "name": "Chính",
                       "stream_links": [
                         {
@@ -414,56 +414,6 @@
                           "type": "hls",
                           "default": true,
                           "url": "https://live05.wecile.app/live/88508431.m3u8"
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "CO LA TV-201500",
-          "name": "⚽ 20:15 | Southampton vs West Ham United",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "image": {
-            "padding": 1,
-            "background_color": "#ececec",
-            "display": "contain",
-            "url": "https://img.cltvap.cc/football/team/4623d3fa1cda20d1f289dce9dc803527.png!w80",
-            "width": 1600,
-            "height": 1200
-          },
-          "labels": [
-            {
-              "text": "● Live",
-              "position": "top-left",
-              "color": "#00ffffff",
-              "text_color": "#ff0000"
-            }
-          ],
-          "sources": [
-            {
-              "id": "CO LA TV-201500",
-              "name": "CO LA TV",
-              "contents": [
-                {
-                  "id": "CO LA TV-201500",
-                  "name": "20:15 | Southampton vs West Ham United",
-                  "streams": [
-                    {
-                      "id": "CO LA TV-201500",
-                      "name": "Chính",
-                      "stream_links": [
-                        {
-                          "id": "lnk-1",
-                          "name": "Link 1",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://live05.wecile.app/live/18812304.m3u8"
                         }
                       ]
                     }
